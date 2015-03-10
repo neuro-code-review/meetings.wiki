@@ -16,5 +16,6 @@ Some issues/ideas that were brought up:
 
 - Values that do not change (constants) should be defined at the top of your code and be written in `ALL_CAPS`. Where possible, include a comment explaining what these values are and where they come from.
 ```
-BANDPASS = (0.01, 0.1) # Frequencies contributing to functional connectivity (Cordes et. al. 2001, ANJR)
+# Frequencies contributing to functional connectivity (Cordes et. al. 2001, ANJR)
+BANDPASS = (0.01, 0.1)
 ```
